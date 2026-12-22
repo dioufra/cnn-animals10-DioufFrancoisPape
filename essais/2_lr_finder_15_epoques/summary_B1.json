@@ -1,0 +1,24 @@
+{
+  "config": {
+    "seed": 42,
+    "image_size": 224,
+    "batch_size": 32,
+    "max_epochs": 15,
+    "patience": 4,
+    "weight_decay": 0.0001,
+    "scheduler": "ReduceLROnPlateau(val_loss, factor=0.3, patience=1)",
+    "debug": false,
+    "experience": "B1",
+    "famille": "B",
+    "optimiseur": "SGD",
+    "lr": 0.02,
+    "n_train": 18325,
+    "n_val": 3927
+  },
+  "params_entrainables": 8527626,
+  "meilleure_epoque": 12,
+  "epoques_effectuees": 15,
+  "val_f1": 0.9744383692741394,
+  "duree_min": 8.024628426149986,
+  "materiel": "NVIDIA GeForce RTX 3060 Laptop GPU"
+}

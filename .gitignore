@@ -1,0 +1,14 @@
+data/
+*.zip
+*.pt
+*.pth
+checkpoints/
+runs/
+wandb/
+.ipynb_checkpoints/
+.env
+kaggle.json
+
+# essais de débogage
+checkpoints_debug/
+results_debug/

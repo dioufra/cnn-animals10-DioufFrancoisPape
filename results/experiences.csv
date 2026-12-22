@@ -1,0 +1,5 @@
+Expérience,Famille,Optimiseur,LR,Batch,Weight decay,Paramètres entraînables,Meilleure époque,Époques effectuées,F1 macro val,Durée (min)
+A1,CNN de zéro,SGD,0.003,32,0.0001,981802,26,30,0.7082,20.5
+A2,CNN de zéro,Adam,0.001,32,0.0001,981802,20,24,0.7963,16.9
+B1,Transfert ResNet-18,SGD,0.02,32,0.0001,8527626,12,16,0.9744,8.5
+B2,Transfert ResNet-18,Adam,0.003,32,0.0001,8527626,7,11,0.967,5.9

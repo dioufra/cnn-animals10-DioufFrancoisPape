@@ -1,0 +1,13 @@
+erreur,reel,predit,confiance,fichier
+A2-1,Vache,Poule,0.999,mucca/OIP-Clk22EfdRb623jSiUv3E6wHaEc.jpeg
+A2-2,Poule,Araignée,0.993,gallina/OIP-jWyyPIdqY9BwyoreibH0mAHaD4.jpeg
+A2-3,Papillon,Araignée,0.986,farfalla/OIP-xTvQNBk_VuZhvbDvdud2bwHaEK.jpeg
+A2-4,Écureuil,Araignée,0.98,scoiattolo/OIP-VgcBBB2uIBc2bZv9hryaCAHaE6.jpeg
+A2-5,Cheval,Araignée,0.977,cavallo/OIP-nARmcgc5PT2QusfQ2LP8YgAAAA.jpeg
+A2-6,Papillon,Araignée,0.972,farfalla/OIP-x4e6igonpr1ImnMoQG0POQHaFj.jpeg
+B1-1,Papillon,Araignée,1.0,farfalla/OIP-sv0Fa6e8tfGEbdouczQq_gHaFg.jpeg
+B1-2,Vache,Poule,1.0,mucca/OIP-Clk22EfdRb623jSiUv3E6wHaEc.jpeg
+B1-3,Écureuil,Chien,1.0,scoiattolo/OIP-uw1eVwUgXCHiBkVA5yU-wwHaFj.jpeg
+B1-4,Vache,Cheval,1.0,mucca/OIP-G725phaTAmA_QdNdnqIWTwHaE8.jpeg
+B1-5,Vache,Cheval,1.0,mucca/OIP-MCW7-Sx3KUR2oJNYDoaLSgEsDq.jpeg
+B1-6,Vache,Mouton,1.0,mucca/OIP-kzmcLMcvWDRa7myr16R6sAHaDf.jpeg
